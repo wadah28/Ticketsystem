@@ -1,0 +1,62 @@
+Aufgabe: Ticketsystem für öffentliche Verkehrsmittel
+
+Ein Verkehrsunternehmen möchte verschiedene Ticketarten verwalten. Alle Tickets besitzen eine Ticketnummer,
+ den Namen des Fahrgastes und die Anzahl der befahrbaren Zonen und die Zonen düfen nicht kleiner als 1 sein.
+Da es kein allgemeines Ticket mit einer einheitlichen Preisberechnung gibt, soll die Klasse Ticket abstrakt sein.
+Jedes konkrete Ticket muss seinen Preis selbst berechnen. Dafür soll die abstrakte Methode
+public abstract double berechnePreis();
+verwendet werden.
+
+Es gibt folgende Ticketarten:
+Einzelticket
+Ein Einzelticket kostet für die erste Zone 2,50 €.
+Für jede weitere Zone kommen 1,20 € hinzu.
+
+Beispiel:
+1 Zone:  2,50 €
+2 Zonen: 3,70 €
+3 Zonen: 4,90 €
+Tagesticket
+Ein Tagesticket kostet für die erste Zone 7,00 €. Für jede weitere Zone kommen 2,00 € hinzu.
+
+Beispiel:
+1 Zone:  7,00 €
+2 Zonen: 9,00 €
+3 Zonen: 11,00 €
+Studententicket
+Ein Studententicket verwendet zunächst den Preis eines Einzeltickets. Studierende erhalten anschließend einen Rabatt von 30 %.
+
+Beispiel für drei Zonen:
+Normalpreis: 4,90 €
+Rabatt:      30 %
+Endpreis:    3,43 €
+
+
+Teil 1: Klassenmodell
+Erstellen Sie folgende Klassen:
+
+Ticket
+Einzelticket
+Tagesticket
+Studententicket
+Ticketsystem
+
+Die Klasse Ticket soll abstrakt sein und folgende Attribute besitzen:
+
+ticketNummer: int
+fahrgastName: String
+anzahlZonen: int
+
+Die Attribute sollen private sein.
+
+Die Klasse soll einen Konstruktor, Getter und die abstrakte Methode berechnePreis() besitzen.
+
+Die Klassen Einzelticket, Tagesticket und Studententicket erben von Ticket und implementieren jeweils eine eigene Preisberechnung.
+
+Teil 2: Polymorphie
+
+Erstellen Sie in der Klasse Ticketsystem verschiedene Ticketobjekte und speichern Sie diese in einer gemeinsamen Liste:
+Durchlaufen Sie die Liste und geben Sie für jedes Ticket den Namen des Fahrgastes, den Tickettyp, die Anzahl der Zonen und den berechneten Preis aus.
+
+Innerhalb der Schleife dürfen keine Prüfungen mit instanceof verwendet werden.
+Die jeweils richtige Methode berechnePreis() soll durch Polymorphie aufgerufen werden.
